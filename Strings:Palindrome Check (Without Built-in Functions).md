@@ -10,11 +10,21 @@ To write a Python program to check whether the string `"google"` is a **palindro
    - If they are equal, print that the string is a palindrome.
    - Otherwise, print that it is not a palindrome.
 4. Execute the program.
-
+a
 ## 🧾 Program
 
-Add code here
+```python
+a = "google"
+b = ""
+
+for i in range(len(a) - 1, -1, -1):
+    b = b + a[i]
+
+if a == b:
+    print("Palindrome")
+else:
+    print("Not a Palindrome")
+```
 
 ## Output
-
-## Result
+![alt text](image-3.png)
